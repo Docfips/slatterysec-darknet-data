@@ -1,39 +1,39 @@
 {
  "countries": [
   {
-   "count": 27271,
+   "count": 27195,
    "lat": 50.976,
    "lon": 2.142,
    "name": "France"
   },
   {
-   "count": 19147,
+   "count": 19157,
    "lat": 45.315,
    "lon": -73.881,
    "name": "Canada"
   },
   {
-   "count": 13434,
-   "lat": 40.162,
-   "lon": -88.089,
+   "count": 13464,
+   "lat": 40.157,
+   "lon": -88.123,
    "name": "United States"
   },
   {
-   "count": 5947,
-   "lat": 52.021,
-   "lon": 5.179,
+   "count": 5966,
+   "lat": 52.023,
+   "lon": 5.178,
    "name": "The Netherlands"
   },
   {
-   "count": 1892,
+   "count": 1905,
    "lat": 51.513,
    "lon": -0.106,
    "name": "United Kingdom"
   },
   {
-   "count": 1476,
-   "lat": 50.272,
-   "lon": 8.956,
+   "count": 1426,
+   "lat": 50.277,
+   "lon": 8.966,
    "name": "Germany"
   },
   {
@@ -43,45 +43,45 @@
    "name": "Bulgaria"
   },
   {
-   "count": 753,
+   "count": 764,
    "lat": 22.278,
    "lon": 114.174,
    "name": "Hong Kong"
   },
   {
-   "count": 602,
-   "lat": -24.898,
-   "lon": -48.952,
+   "count": 615,
+   "lat": -24.906,
+   "lon": -48.961,
    "name": "Brazil"
   },
   {
-   "count": 468,
+   "count": 471,
    "lat": 50.853,
    "lon": 4.347,
    "name": "Belgium"
   },
   {
-   "count": 359,
-   "lat": 32.856,
-   "lon": 114.153,
+   "count": 361,
+   "lat": 32.881,
+   "lon": 114.158,
    "name": "China"
   },
   {
-   "count": 169,
+   "count": 172,
    "lat": 31.507,
    "lon": 34.751,
    "name": "Israel"
   },
   {
-   "count": 161,
-   "lat": 23.783,
+   "count": 157,
+   "lat": 23.784,
    "lon": 54.52,
    "name": "United Arab Emirates"
   },
   {
-   "count": 137,
+   "count": 138,
    "lat": 55.809,
-   "lon": 39.127,
+   "lon": 39.116,
    "name": "Russia"
   },
   {
@@ -91,8 +91,8 @@
    "name": "Portugal"
   },
   {
-   "count": 84,
-   "lat": 1.338,
+   "count": 83,
+   "lat": 1.337,
    "lon": 103.78,
    "name": "Singapore"
   },
@@ -157,9 +157,9 @@
    "name": "Spain"
   },
   {
-   "count": 33,
-   "lat": -6.388,
-   "lon": 108.535,
+   "count": 34,
+   "lat": -6.405,
+   "lon": 108.508,
    "name": "Indonesia"
   },
   {
@@ -169,9 +169,9 @@
    "name": "Taiwan"
   },
   {
-   "count": 28,
-   "lat": 16.766,
-   "lon": 107.009,
+   "count": 29,
+   "lat": 16.745,
+   "lon": 107.037,
    "name": "Vietnam"
   },
   {
@@ -199,9 +199,9 @@
    "name": "Pakistan"
   },
   {
-   "count": 23,
-   "lat": 19.476,
-   "lon": -98.028,
+   "count": 22,
+   "lat": 19.604,
+   "lon": -98.275,
    "name": "Mexico"
   },
   {
@@ -344,6 +344,12 @@
   },
   {
    "count": 3,
+   "lat": 10.487,
+   "lon": -66.874,
+   "name": "Venezuela"
+  },
+  {
+   "count": 3,
    "lat": 59.913,
    "lon": 10.739,
    "name": "Norway"
@@ -395,12 +401,6 @@
    "lat": 26.224,
    "lon": 50.581,
    "name": "Bahrain"
-  },
-  {
-   "count": 2,
-   "lat": 10.487,
-   "lon": -66.874,
-   "name": "Venezuela"
   },
   {
    "count": 2,
@@ -515,208 +515,214 @@
    "lat": 40.377,
    "lon": 49.888,
    "name": "Azerbaijan"
+  },
+  {
+   "count": 1,
+   "lat": 33.0,
+   "lon": 66.0,
+   "name": "Afghanistan"
   }
  ],
  "feed": [
   {
-   "country": "Canada",
-   "ip": "85.217.149.17",
-   "port": 47933,
+   "country": "United States",
+   "ip": "143.42.164.97",
+   "port": 44401,
    "proto": "TCP",
-   "ts": 1798260811
+   "ts": 1798261803
   },
   {
    "country": "France",
-   "ip": "85.217.140.53",
-   "port": 13144,
+   "ip": "85.217.140.47",
+   "port": 48409,
    "proto": "TCP",
-   "ts": 1798260811
+   "ts": 1798261803
+  },
+  {
+   "country": "France",
+   "ip": "85.217.140.9",
+   "port": 44384,
+   "proto": "TCP",
+   "ts": 1798261803
+  },
+  {
+   "country": "United States",
+   "ip": "172.236.111.128",
+   "port": 52931,
+   "proto": "TCP",
+   "ts": 1798261803
   },
   {
    "country": "The Netherlands",
    "ip": "31.14.32.8",
-   "port": 35881,
+   "port": 61434,
    "proto": "TCP",
-   "ts": 1798260811
+   "ts": 1798261803
   },
   {
    "country": "France",
-   "ip": "85.217.140.23",
-   "port": 19261,
+   "ip": "85.217.140.54",
+   "port": 18,
    "proto": "TCP",
-   "ts": 1798260811
+   "ts": 1798261803
   },
   {
-   "country": "France",
-   "ip": "85.217.140.14",
-   "port": 12092,
+   "country": "Canada",
+   "ip": "85.217.149.38",
+   "port": 51744,
    "proto": "TCP",
-   "ts": 1798260811
+   "ts": 1798261803
   },
   {
-   "country": "The Netherlands",
-   "ip": "31.14.32.7",
-   "port": 1934,
+   "country": "Canada",
+   "ip": "85.217.149.7",
+   "port": 30552,
    "proto": "TCP",
-   "ts": 1798260811
+   "ts": 1798261803
   },
   {
    "country": "United States",
    "ip": "172.245.187.193",
    "port": 21027,
    "proto": "UDP",
-   "ts": 1798260811
-  },
-  {
-   "country": "Canada",
-   "ip": "85.217.149.74",
-   "port": 7148,
-   "proto": "TCP",
-   "ts": 1798260811
-  },
-  {
-   "country": "Canada",
-   "ip": "85.217.149.28",
-   "port": 35575,
-   "proto": "TCP",
-   "ts": 1798260811
-  },
-  {
-   "country": "Canada",
-   "ip": "85.217.149.8",
-   "port": 10226,
-   "proto": "TCP",
-   "ts": 1798260811
+   "ts": 1798261803
   },
   {
    "country": "France",
-   "ip": "85.217.140.54",
-   "port": 18876,
+   "ip": "85.217.140.4",
+   "port": 7612,
    "proto": "TCP",
-   "ts": 1798260811
+   "ts": 1798261803
   },
   {
    "country": "France",
    "ip": "85.217.140.39",
-   "port": 16707,
+   "port": 23313,
    "proto": "TCP",
-   "ts": 1798260811
+   "ts": 1798261803
+  },
+  {
+   "country": "Canada",
+   "ip": "85.217.149.66",
+   "port": 63352,
+   "proto": "TCP",
+   "ts": 1798261803
+  },
+  {
+   "country": "United States",
+   "ip": "99.142.74.249",
+   "port": 22,
+   "proto": "TCP",
+   "ts": 1798261803
+  },
+  {
+   "country": "United States",
+   "ip": "99.142.74.249",
+   "port": 23,
+   "proto": "TCP",
+   "ts": 1798261803
+  },
+  {
+   "country": "United States",
+   "ip": "99.142.74.249",
+   "port": 23,
+   "proto": "TCP",
+   "ts": 1798261803
+  },
+  {
+   "country": "United States",
+   "ip": "64.62.197.50",
+   "port": 500,
+   "proto": "UDP",
+   "ts": 1798261803
+  },
+  {
+   "country": "France",
+   "ip": "85.217.140.54",
+   "port": 12264,
+   "proto": "TCP",
+   "ts": 1798261803
+  },
+  {
+   "country": "France",
+   "ip": "85.217.140.42",
+   "port": 10681,
+   "proto": "TCP",
+   "ts": 1798261803
+  },
+  {
+   "country": "Canada",
+   "ip": "85.217.149.22",
+   "port": 51536,
+   "proto": "TCP",
+   "ts": 1798261803
+  },
+  {
+   "country": "The Netherlands",
+   "ip": "89.21.67.147",
+   "port": 51897,
+   "proto": "TCP",
+   "ts": 1798261803
+  },
+  {
+   "country": "Canada",
+   "ip": "85.217.149.41",
+   "port": 16011,
+   "proto": "TCP",
+   "ts": 1798261803
+  },
+  {
+   "country": "France",
+   "ip": "85.217.140.9",
+   "port": 65405,
+   "proto": "TCP",
+   "ts": 1798261803
+  },
+  {
+   "country": "France",
+   "ip": "85.217.140.26",
+   "port": 43120,
+   "proto": "TCP",
+   "ts": 1798261803
   },
   {
    "country": "France",
    "ip": "85.217.140.28",
-   "port": 15118,
+   "port": 39695,
    "proto": "TCP",
-   "ts": 1798260811
-  },
-  {
-   "country": "France",
-   "ip": "85.217.140.3",
-   "port": 42590,
-   "proto": "TCP",
-   "ts": 1798260811
-  },
-  {
-   "country": "France",
-   "ip": "85.217.140.8",
-   "port": 40576,
-   "proto": "TCP",
-   "ts": 1798260811
-  },
-  {
-   "country": "France",
-   "ip": "85.217.140.33",
-   "port": 41052,
-   "proto": "TCP",
-   "ts": 1798260811
-  },
-  {
-   "country": "Canada",
-   "ip": "85.217.149.49",
-   "port": 22540,
-   "proto": "TCP",
-   "ts": 1798260811
-  },
-  {
-   "country": "Brazil",
-   "ip": "200.138.46.53",
-   "port": 62340,
-   "proto": "TCP",
-   "ts": 1798260811
-  },
-  {
-   "country": "Canada",
-   "ip": "85.217.149.21",
-   "port": 1230,
-   "proto": "TCP",
-   "ts": 1798260811
-  },
-  {
-   "country": "United States",
-   "ip": "66.132.159.187",
-   "port": 5349,
-   "proto": "UDP",
-   "ts": 1798260811
-  },
-  {
-   "country": "France",
-   "ip": "85.217.140.47",
-   "port": 50919,
-   "proto": "TCP",
-   "ts": 1798260811
+   "ts": 1798261803
   },
   {
    "country": "The Netherlands",
-   "ip": "204.76.203.44",
-   "port": 28097,
+   "ip": "81.19.216.105",
+   "port": 46489,
    "proto": "TCP",
-   "ts": 1798260811
-  },
-  {
-   "country": "Canada",
-   "ip": "85.217.149.38",
-   "port": 23799,
-   "proto": "TCP",
-   "ts": 1798260811
-  },
-  {
-   "country": "Canada",
-   "ip": "85.217.149.67",
-   "port": 11014,
-   "proto": "TCP",
-   "ts": 1798260811
-  },
-  {
-   "country": "The Netherlands",
-   "ip": "31.14.32.6",
-   "port": 51650,
-   "proto": "TCP",
-   "ts": 1798260811
+   "ts": 1798261803
   }
  ],
  "top_ports": [
   {
-   "count": 5754,
+   "count": 5753,
    "port": 21027
   },
   {
-   "count": 260,
+   "count": 259,
    "port": 6379
   },
   {
-   "count": 241,
+   "count": 243,
    "port": 138
   },
   {
-   "count": 198,
+   "count": 200,
    "port": 22
   },
   {
-   "count": 189,
+   "count": 191,
    "port": 23
   },
   {
-   "count": 183,
+   "count": 185,
    "port": 8080
   },
   {
@@ -724,11 +730,11 @@
    "port": 443
   },
   {
-   "count": 153,
+   "count": 152,
    "port": 80
   },
   {
-   "count": 95,
+   "count": 96,
    "port": 3389
   },
   {
@@ -736,15 +742,15 @@
    "port": 53
   },
   {
-   "count": 88,
+   "count": 89,
    "port": 8443
   },
   {
-   "count": 80,
+   "count": 81,
    "port": 5060
   }
  ],
- "total_24h": 73880,
- "unique_ips_24h": 6537,
- "updated": 1798260900
+ "total_24h": 73857,
+ "unique_ips_24h": 6541,
+ "updated": 1798261800
 }
